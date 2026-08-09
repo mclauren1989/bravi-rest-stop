@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bravi Rest Stop | Điểm dừng chân</title>
+<meta name="description" content="Bravi Rest Stop - Điểm dừng chân, cà phê, món ăn và không gian thư giãn.">
+<style>
+:root{--brown:#4b2f22;--gold:#c9a45c;--cream:#f7f2e9;--dark:#241812;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--dark);background:var(--cream);line-height:1.6}
+header{position:sticky;top:0;z-index:10;background:rgba(75,47,34,.97);color:#fff}
+.nav{max-width:1100px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:24px;font-weight:800;letter-spacing:.5px}.logo span{color:var(--gold)}
+nav a{color:#fff;text-decoration:none;margin-left:22px;font-size:14px}
+.hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:80px 20px;background:linear-gradient(135deg,#4b2f22,#7a5339)}
+.hero-inner{max-width:850px;color:#fff}.tag{color:var(--gold);font-weight:700;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.05;margin:14px 0}
+.hero p{font-size:20px;opacity:.92;margin-bottom:28px}
+.btn{display:inline-block;padding:13px 24px;border-radius:30px;background:var(--gold);color:#241812;text-decoration:none;font-weight:700;margin:5px}
+.btn.outline{background:transparent;color:#fff;border:1px solid #fff}
+section{max-width:1100px;margin:auto;padding:75px 20px}
+.title{text-align:center;margin-bottom:40px}.title small{color:var(--gold);font-weight:800;letter-spacing:2px}.title h2{font-size:34px;color:var(--brown)}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+.card{background:#fff;border-radius:18px;padding:28px;box-shadow:0 8px 30px rgba(50,30,20,.08)}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.item h3{color:var(--brown);margin-bottom:6px}.price{color:var(--gold);font-weight:800}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.photo{height:190px;border-radius:16px;background:linear-gradient(135deg,#d6c0a0,#79543b);display:grid;place-items:center;color:#fff;font-weight:700}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+footer{background:var(--brown);color:#fff;text-align:center;padding:30px 20px}
+@media(max-width:750px){nav{display:none}.about,.contact{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.menu,.gallery{grid-template-columns:1fr}.hero{min-height:70vh}}
+</style>
+</head>
+<body>
+<header>
+<div class="nav">
+<div class="logo">Bravi <span>Rest Stop</span></div>
+<nav>
+<a href="#gioi-thieu">Giới thiệu</a>
+<a href="#menu">Menu</a>
+<a href="#hinh-anh">Hình ảnh</a>
+<a href="#lien-he">Liên hệ</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="hero-inner">
+<div class="tag">Điểm dừng chân • Cà phê • Ẩm thực</div>
+<h1>Bravi Rest Stop</h1>
+<p>Một góc nhỏ để nghỉ chân, thưởng thức ly cà phê và dùng bữa thật trọn vẹn trên hành trình của bạn.</p>
+<a class="btn" href="#menu">Xem menu</a>
+<a class="btn outline" href="#lien-he">Liên hệ Bravi</a>
+</div>
+</section>
+
+<section id="gioi-thieu">
+<div class="title"><small>VỀ BRAVI</small><h2>Không chỉ là một điểm dừng chân</h2></div>
+<div class="about">
+<div>
+<p>Bravi Rest Stop hướng đến một không gian thân thiện, sạch sẽ và chỉn chu cho khách đường xa, khách địa phương và những ai muốn tìm một nơi để nghỉ ngơi.</p>
+<br>
+<p>Từ một ly cà phê, món ăn ngon đến vài phút thư giãn — Bravi mong muốn mỗi lần ghé qua đều là một trải nghiệm đáng nhớ.</p>
+</div>
+<div class="card"><h3>☕ Cà phê</h3><p>Đậm vị, thơm ngon, phù hợp cho một buổi sáng hoặc một chặng nghỉ giữa hành trình.</p><br><h3>🍜 Ẩm thực</h3><p>Các món ăn tiện lợi, ngon miệng và phù hợp nhiều đối tượng khách hàng.</p></div>
+</div>
+</section>
+
+<section id="menu">
+<div class="title"><small>THỰC ĐƠN</small><h2>Món ngon tại Bravi</h2></div>
+<div class="menu">
+<div class="card item"><h3>Cà phê dừa</h3><p>Cà phê đậm vị kết hợp vị béo thơm của dừa.</p><div class="price">Liên hệ giá</div></div>
+<div class="card item"><h3>Cà phê sữa</h3><p>Hương cà phê truyền thống, cân bằng cùng sữa.</p><div class="price">Liên hệ giá</div></div>
+<div class="card item"><h3>Trà Atiso đỏ</h3><p>Thức uống thanh mát, phù hợp những ngày nắng.</p><div class="price">Liên hệ giá</div></div>
+<div class="card item"><h3>Mì trộn</h3><p>Món ăn nhanh, tiện lợi cho buổi chiều.</p><div class="price">Liên hệ giá</div></div>
+<div class="card item"><h3>Bún mọc</h3><p>Một lựa chọn nhẹ nhàng, thơm ngon cho bữa ăn.</p><div class="price">Liên hệ giá</div></div>
+<div class="card item"><h3>Cơm trưa</h3><p>Phù hợp khách địa phương và dân văn phòng.</p><div class="price">Liên hệ giá</div></div>
+</div>
+</section>
+
+<section id="hinh-anh">
+<div class="title"><small>BRAVI</small><h2>Không gian & hình ảnh</h2></div>
+<div class="gallery">
+<div class="photo">Ảnh không gian quán</div>
+<div class="photo">Ảnh cà phê</div>
+<div class="photo">Ảnh món ăn</div>
+<div class="photo">Ảnh khu vực nghỉ chân</div>
+<div class="photo">Ảnh đồ uống</div>
+<div class="photo">Ảnh Bravi</div>
+</div>
+</section>
+
+<section id="lien-he">
+<div class="title"><small>GHÉ BRAVI</small><h2>Liên hệ & chỉ đường</h2></div>
+<div class="contact">
+<div class="card">
+<h3>Bravi Rest Stop</h3>
+<p>📍 Địa chỉ: <strong>Thêm địa chỉ của bạn</strong></p>
+<p>☎️ Điện thoại: <strong>Thêm số điện thoại</strong></p>
+<p>🕐 Giờ mở cửa: <strong>Thêm giờ mở cửa</strong></p>
+<br>
+<a class="btn" href="#" onclick="alert('Hãy thay dấu # bằng link Google Maps của Bravi.');return false;">Mở Google Maps</a>
+</div>
+<div class="card">
+<h3>Kết nối với Bravi</h3>
+<p>Facebook: Thêm link fanpage</p>
+<p>TikTok: Thêm link TikTok</p>
+<p>Instagram: Thêm link Instagram</p>
+<br><p><strong>Một điểm dừng chân nhỏ, một trải nghiệm thật đáng nhớ.</strong></p></div>
+</div>
+</section>
+
+<footer>© 2026 Bravi Rest Stop — Điểm dừng chân trên hành trình của bạn.</footer>
+</body>
+</html>
